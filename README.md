@@ -56,4 +56,4 @@ Click a key in the **Shortcuts** section to change it.
 ## License
 
 GPL-3.0-or-later, see [LICENSE](LICENSE). Based on Node Peek by mlstr0m,
-modified by fthn3d.
+modified by fthn3d. 
